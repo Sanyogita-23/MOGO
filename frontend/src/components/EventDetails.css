@@ -1,0 +1,147 @@
+
+.event-details-page {
+  min-height: 100vh;
+  padding: 45px 6%;
+  background: #090711;
+  color: white;
+}
+
+.back-button {
+  padding: 12px 20px;
+  margin-bottom: 30px;
+  color: white;
+  background: #21182d;
+  border: 1px solid #49345d;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.back-button:hover {
+  background: #792bdc;
+}
+
+.event-details-container {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 40px;
+  align-items: start;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.details-image {
+  height: 520px;
+  overflow: hidden;
+  border-radius: 20px;
+  border: 1px solid #30253b;
+}
+
+.details-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.details-content {
+  padding: 25px 0;
+}
+
+.details-category {
+  display: inline-block;
+  padding: 8px 15px;
+  border-radius: 30px;
+  background: linear-gradient(110deg, #792bdc, #ed36a6);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.details-content h1 {
+  margin: 22px 0;
+  font-size: 38px;
+  line-height: 1.2;
+}
+
+.details-location,
+.details-date {
+  margin: 15px 0;
+  color: #c6b4d6;
+  font-size: 15px;
+}
+
+.ticket-box {
+  margin-top: 35px;
+  padding: 25px;
+  border: 1px solid #49345d;
+  border-radius: 16px;
+  background: #17121f;
+}
+
+.ticket-box h3 {
+  margin-bottom: 20px;
+  font-size: 21px;
+}
+
+.ticket-counter {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.ticket-counter button {
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  background: linear-gradient(110deg, #792bdc, #ed36a6);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.ticket-counter strong {
+  font-size: 20px;
+}
+
+.ticket-total {
+  display: flex;
+  justify-content: space-between;
+  margin: 25px 0;
+  padding-top: 20px;
+  border-top: 1px solid #49345d;
+}
+
+.ticket-total strong {
+  color: #f05bb8;
+  font-size: 22px;
+}
+
+.confirm-booking {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  background: linear-gradient(110deg, #792bdc, #ed36a6);
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.confirm-booking:hover {
+  opacity: 0.85;
+}
+
+@media (max-width: 750px) {
+  .event-details-container {
+    grid-template-columns: 1fr;
+  }
+
+  .details-image {
+    height: 300px;
+  }
+
+  .details-content h1 {
+    font-size: 29px;
+  }
+}

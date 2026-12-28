@@ -1,0 +1,18 @@
+
+# React frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Spring Boot
+backend/backend/target/
+
+# Private configuration
+**/.env
+**/.env.*
+!**/.env.example
+**/application.properties
+
+# IDE
+.vscode/
+.idea/
